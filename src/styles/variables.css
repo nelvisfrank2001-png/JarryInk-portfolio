@@ -1,0 +1,72 @@
+:root {
+  /* ===== Brand palette =====
+     Main color: #03045E (deep navy) — base background, structure
+     Sub color:  #0077B6 (bright blue) — buttons, highlights, gradient accents
+     Every other token below is built only from these two colors. */
+  --purple: #0077b6; /* primary accent (sub blue) */
+  --pink: #3f99c8; /* secondary accent (lighter blue tint) */
+  --cyan: #3f99c8; /* highlight accent (lighter blue tint) */
+
+  --purple-rgb: 0, 119, 182;
+  --pink-rgb: 63, 153, 200;
+  --cyan-rgb: 63, 153, 200;
+
+  /* Tints, built from the brand colors only */
+  --purple-08: rgba(var(--purple-rgb), 0.08);
+  --purple-15: rgba(var(--purple-rgb), 0.15);
+  --purple-25: rgba(var(--purple-rgb), 0.25);
+  --pink-15: rgba(var(--pink-rgb), 0.15);
+  --pink-25: rgba(var(--pink-rgb), 0.25);
+  --cyan-15: rgba(var(--cyan-rgb), 0.15);
+  --cyan-25: rgba(var(--cyan-rgb), 0.25);
+
+  --gradient-brand: linear-gradient(135deg, var(--purple) 0%, var(--pink) 100%);
+  --gradient-glow: linear-gradient(135deg, var(--purple) 0%, var(--pink) 55%, #03045e 100%);
+
+  /* ===== Neutrals (dark UI base, built from the navy main color) ===== */
+  --bg: #03045e;
+  --bg-elevated: #060a6e;
+  --bg-elevated-2: #0a107e;
+  --text: #f0f6fc;
+  --text-muted: rgba(240, 246, 252, 0.68);
+  --text-faint: rgba(240, 246, 252, 0.45);
+  --border: rgba(240, 246, 252, 0.12);
+  --border-strong: rgba(240, 246, 252, 0.24);
+
+  /* Legacy aliases kept so older component code keeps working */
+  --color-main: var(--bg);
+  --color-sub: var(--text);
+  --sub-95: var(--text);
+  --sub-80: var(--text-muted);
+  --sub-60: var(--text-muted);
+  --sub-40: var(--text-faint);
+  --sub-15: var(--border);
+  --sub-08: rgba(240, 246, 252, 0.06);
+  --main-70: var(--text-muted);
+  --main-40: var(--bg-elevated);
+  --main-20: var(--bg-elevated);
+
+  /* Type */
+  --font-body: "Poppins", sans-serif;
+
+  /* Scale */
+  --fs-eyebrow: 0.78rem;
+  --fs-body: 1rem;
+  --fs-lead: 1.15rem;
+  --fs-h3: 1.5rem;
+  --fs-h2: clamp(1.9rem, 3.2vw, 2.6rem);
+  --fs-h1: clamp(2.6rem, 6vw, 4.6rem);
+
+  /* Layout */
+  --max-width: 1200px;
+  --gutter: clamp(1.25rem, 5vw, 4rem);
+  --radius-sm: 8px;
+  --radius-md: 16px;
+
+  /* Rhythm */
+  --section-pad-y: clamp(4rem, 9vw, 7rem);
+
+  /* Motion */
+  --transition-fast: 160ms ease;
+  --transition: 240ms ease;
+}

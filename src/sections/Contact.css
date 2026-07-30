@@ -1,0 +1,89 @@
+.contact {
+  background-color: var(--bg-elevated);
+  border-top: 1px solid var(--border);
+}
+
+.contact__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact__lead {
+  font-size: var(--fs-lead);
+  color: var(--text-muted);
+  max-width: 46ch;
+  margin: 1rem auto 0;
+}
+
+.contact__card {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: clamp(2rem, 5vw, 3.25rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.25rem;
+  text-align: center;
+  overflow: hidden;
+}
+
+.contact__card-mark {
+  position: absolute;
+  top: -30px;
+  right: -30px;
+  width: 130px;
+  height: 130px;
+  opacity: 0.16;
+}
+
+.contact__details {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+  margin: 0;
+}
+
+.contact__detail {
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.contact__detail:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.contact__detail dt {
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 0.4rem;
+}
+
+.contact__detail dd {
+  margin: 0;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--text);
+}
+
+.contact__detail dd a {
+  transition: color var(--transition-fast);
+}
+
+.contact__detail dd a:hover {
+  color: var(--pink);
+}
+
+@media (max-width: 560px) {
+  .contact__card {
+    padding: 2rem 1.5rem;
+  }
+}
